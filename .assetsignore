@@ -1,0 +1,6 @@
+# Publish only the website pages and their images.
+/*
+!/index.html
+!/terms.html
+!/privacy.html
+!/imgs/
